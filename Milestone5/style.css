@@ -33,7 +33,7 @@
     padding: 10px;
 }
 
-.cart
+.icon
 {
     width: 64px;
     height: 64px;
@@ -88,8 +88,14 @@
 
 .product-img
 {
-    width: 200;
+    width: 200px;
     height: 200px;
     border: 1px solid black;
     object-fit: cover;
+}
+
+.product-img_listing
+{
+    width: 50%;
+    height: 50%;
 }
