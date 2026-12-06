@@ -5,55 +5,112 @@
         <link rel="stylesheet" href="style.css">
     </head>
     <body>
-        <div class="container">
-            <div class = "header">
-                <h1>Milestone 5 | E-Commerce</h1>
-            </div>
 
-            <div class="nav">
-                <a href="cart.html">
-                    <img class="cart" src="assets/shopping-cart.png">
-                </a>
-            </div>
-            
-            <div class="main">
-                <h2 style="justify-self: center;">Catalogue</h2>
+    <div class="container">
 
-                <div class="catalogue">
-                    <a href="" class="product">
-                        <img class="product-img" src="./products/NA-NA NA-NA BOO-BOO.png" alt="sticker">
-                        <p class="product-title">Sticker</p>
-                        <p class="product-stock">Stock: </p>
-                        <p class="product-price">$1.00</p>
-                        <button class="product-cart">Add to Cart</button>
-                    </a>
-                    <a href="" class="product">
-                        <img class="product-img" src="./products/chair.png" alt="recliner">
-                        <p class="product-title">Recliner</p>
-                        <p class="product-stock">Stock: </p>
-                        <p class="product-price">$53.97</p>
-                        <button class="product-cart">Add to Cart</button>
-                    </a>
-                    <a href="" class="product">
-                        <img class="product-img" src="./products/71aCli5M3fL._AC_SL1500_.jpg" alt="chairs">
-                        <p class="product-title">Dining Chairs</p>
-                        <p class="product-stock">Stock: </p>
-                        <p class="product-price">$45.50</p>
-                        <button class="product-cart">Add to Cart</button>
-                    </a>
-                    <a href="" class="product">
-                        <img class="product-img" src="./products/OIP.png" alt="hat">
-                        <p class="product-title">Hat</p>
-                        <p class="product-stock">Stock: </p>
-                        <p class="product-price">$5.00</p>
-                        <button class="product-cart">Add to Cart</button>
-                    </a>
-                    
-                </div>
-            </div>
-            <div class="footer">
-                <h3>Footer</h3>
-            </div>
+        <div class="header">
+            <h1>Milestone 5 | E-Commerce</h1>
         </div>
+
+        <div class="nav">
+            <a href="cart.html">
+                <img class="icon" src="assets/shopping-cart.png" alt="Cart">
+            </a>
+        </div>
+
+        <div class="main">
+
+            <h2 style="justify-self:center;">Catalogue</h2>
+
+            <div class="catalogue">
+
+                <div class="product">
+
+                    <a href="product_sticker.html">
+                        <img class="product-img"
+                            src="./products/NA-NA NA-NA BOO-BOO.png"
+                            alt="Sticker">
+                    </a>
+
+                    <p class="product-title">Sticker</p>
+                    <p class="product-stock">Stock: 20</p>
+                    <p class="product-price">$1.00</p>
+
+                    <button class="product-cart"
+                            onclick="addToCart('Sticker', 1.00)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+                <div class="product">
+
+                    <a href="product_recliner.html">
+                        <img class="product-img"
+                            src="./products/chair.png"
+                            alt="Recliner">
+                    </a>
+
+                    <p class="product-title">Recliner</p>
+                    <p class="product-stock">Stock: 5</p>
+                    <p class="product-price">$53.97</p>
+
+                    <button class="product-cart"
+                            onclick="addToCart('Recliner', 53.97)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+                <div class="product">
+
+                    <a href="product_chairs.html">
+                        <img class="product-img"
+                            src="./products/71aCli5M3fL._AC_SL1500_.jpg"
+                            alt="Dining Chairs">
+                    </a>
+
+                    <p class="product-title">Dining Chairs</p>
+                    <p class="product-stock">Stock: 8</p>
+                    <p class="product-price">$45.50</p>
+
+                    <button class="product-cart"
+                            onclick="addToCart('Dining Chairs', 45.50)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+                <div class="product">
+
+                    <a href="product_hat.html">
+                        <img class="product-img"
+                            src="./products/OIP.png"
+                            alt="Hat">
+                    </a>
+
+                    <p class="product-title">Hat</p>
+                    <p class="product-stock">Stock: 10</p>
+                    <p class="product-price">$5.00</p>
+
+                    <button class="product-cart"
+                            onclick="addToCart('Hat', 5.00)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="footer">
+            <h3>Milestone 5</h3>
+        </div>
+
+    </div>
+
+    <script src="cart.js"></script>
+
     </body>
 </html>
