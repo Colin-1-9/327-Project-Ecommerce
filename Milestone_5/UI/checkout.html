@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Checkout</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+
+    <div class="container">
+
+        <div class="header">
+            <h1>Checkout</h1>
+        </div>
+
+        <div class="nav">
+            <a href="index.html">Catalogue</a>
+            <a href="cart.html">Cart</a>
+        </div>
+
+        <div class="main">
+
+            <div class="checkout-container">
+
+                <div id="checkout-items">
+                    <!-- Populated by JavaScript -->
+                </div>
+
+                <div class="checkout-summary">
+
+                    <h2>Order Summary</h2>
+
+                    <p>Items: <span id="item-count">0</span></p>
+
+                    <p>Subtotal: $<span id="subtotal">0.00</span></p>
+
+                    <p>Shipping: $0.00</p>
+
+                    <h3>Total: $<span id="total">0.00</span></h3>
+
+                    <button id="checkout-btn">
+                        Complete Checkout
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="checkout-status">
+
+                <h2>Transaction Status</h2>
+
+                <p id="status">
+                    Waiting for checkout...
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="footer">
+            <h3>Team E-Commerce</h3>
+        </div>
+
+    </div>
+
+    <script src="checkout.js"></script>
+
+    </body>
+</html>
