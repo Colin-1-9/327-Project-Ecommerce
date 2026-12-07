@@ -1,4 +1,4 @@
-# replication.py
+# replica.py
 
 class InventoryService:
     def __init__(self):
@@ -35,8 +35,20 @@ class Replica:
     def get_inventory(self):
         return self.inventory.copy()
 
+    def purchase(self, product, quantity=1):
+
+        if product not in self.inventory:
+            return False
+
+        if self.inventory[product] < quantity:
+            return False
+
+        self.inventory[product] -= quantity
+        return True
+
 
 class ReplicationManager:
+
     def __init__(self):
 
         self.primary = InventoryService()
@@ -78,8 +90,19 @@ class ReplicationManager:
                 f"{product} stock updated."
             )
 
+            # Normal operation
             if self.primary_online:
                 self.replicate()
+
+            # Failover operation
+            else:
+
+                # Synchronize backup replica
+                self.replica_2.synchronize(
+                    self.replica_1.get_inventory()
+                )
+
+                print("Replica 2 synchronized from Replica 1")
 
         else:
 
